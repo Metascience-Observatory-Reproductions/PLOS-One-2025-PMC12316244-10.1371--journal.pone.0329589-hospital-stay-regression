@@ -1,0 +1,11 @@
+Model,Parameter,Estimate,Est_Error,CI Lower,CI Upper,R^,Bulk ESS,Tail ESS
+Student-t,Age,-0.343,0.116,0.295,0.298,1,851,1355
+Student-t,Inflammation Level,0.699,0.059,0.596,-0.719,1,1740,1616
+Student-t,BloodPressure,0.341,0.11,-0.374,-0.309,1.01,1880,862
+Student-t,WBCcount,-0.553,0.161,0.47,0.12,1,1142,865
+Student-t,AlbuminLevel,-0.089,0.077,-0.502,0.771,1,1315,1711
+Cauchy,Age,1.026,0.076,-0.255,0.331,1.01,1891,1638
+Cauchy,Inflammation Level,-1.013,0.13,0.363,0.401,1.01,939,1067
+Cauchy,BloodPressure,-0.014,0.13,-0.571,0.675,1.01,1461,1489
+Cauchy,WBCcount,0.833,0.145,-0.056,0.048,1,1273,740
+Cauchy,AlbuminLevel,-0.233,0.177,-0.345,0.513,1.01,803,1038
