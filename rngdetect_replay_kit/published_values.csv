@@ -1,11 +1,11 @@
-block,finding,index,location,cell_text,published,tolerance,claimed
-F1B1,rng_t8_numpy_legacy_123,0,"Table 8, row 2, column 3","−0,343",-343.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,1,"Table 8, row 3, column 3","0,699",699.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,2,"Table 8, row 4, column 3","0,341",341.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,3,"Table 8, row 5, column 3","−0,553",-553.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,4,"Table 8, row 6, column 3","−0,089",-89.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,5,"Table 8, row 7, column 3","1,026",1026.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,6,"Table 8, row 8, column 3","−1,013",-1013.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,7,"Table 8, row 9, column 3","−0,014",-14.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,8,"Table 8, row 10, column 3","0,833",833.0,0.5000000005,1
-F1B1,rng_t8_numpy_legacy_123,9,"Table 8, row 11, column 3","−0,233",-233.0,0.5000000005,1
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_t8_numpy_legacy_123,0,"Table 8, row 2, column 3","−0,343",-343.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,1,"Table 8, row 3, column 3","0,699",699.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,2,"Table 8, row 4, column 3","0,341",341.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,3,"Table 8, row 5, column 3","−0,553",-553.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,4,"Table 8, row 6, column 3","−0,089",-89.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,5,"Table 8, row 7, column 3","1,026",1026.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,6,"Table 8, row 8, column 3","−1,013",-1013.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,7,"Table 8, row 9, column 3","−0,014",-14.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,8,"Table 8, row 10, column 3","0,833",833.0,0.5000000005,round,0.7500000007500001,1,
+F1B1,rng_t8_numpy_legacy_123,9,"Table 8, row 11, column 3","−0,233",-233.0,0.5000000005,round,0.7500000007500001,1,
