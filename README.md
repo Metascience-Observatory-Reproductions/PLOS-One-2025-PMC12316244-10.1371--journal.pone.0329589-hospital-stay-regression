@@ -16,6 +16,10 @@ For how Table 8 itself was produced, the section "Hospital stay duration dataset
 
 The Data Availability statement says: "The datasets used and analyzed during the current study are publicly available on Zenodo at the following DOI: https://doi.org/10.5281/zenodo.15735828." `table8.csv` transcribes Table 8 from the article XML (converting the printed decimal commas `,` to decimal points `.`).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Finding
 
 All **70 numeric cells** of Table 8 (10 rows × 7 columns) are reproduced at their printed precision by seven consecutive calls to NumPy's legacy random-number generator seeded with `123`:
@@ -184,7 +188,3 @@ cover the rest of the reproduction.
     cd rngdetect_replay_kit && python replay.py
 
 **Funding stated** (Funding Statement). "This work was supported and funded by the Deanship of Scientific Research at Imam Mohammad Ibn Saud Islamic University (IMSIU) (grant number IMSIU-DDRSP2501)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
